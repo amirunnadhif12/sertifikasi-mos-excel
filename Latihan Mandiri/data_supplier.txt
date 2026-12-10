@@ -1,0 +1,6 @@
+SupplierID	CompanyName	City	ContactEmail	PostalCode
+SUP-01	PT Sinar Pustaka	Jakarta	sales@sinarpustaka.id	10110
+SUP-02	CV Karya Mandiri	Bandung	info@karyamandiri.id	40115
+SUP-03	UD Jaya Abadi	Surabaya	order@jayaabadi.id	60175
+SUP-04	PT Mitra Media	Semarang	cs@mitramedia.id	50132
+SUP-05	CV Pelita Grafika	Yogyakarta	hello@pelitagrafika.id	55122

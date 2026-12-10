@@ -1,0 +1,45 @@
+1. Import data from file
+	- rename column
+	- change data type / format?
+	- rename / data correction
+	- transform data after being loaded
+	- refresh queries and connection (after make some changes to the data source)
+2. About data displayed 
+	- Find & replace data (also replace formatting)
+	- hyperlink
+	- page layout / print layout (header & footer)
+	- named range
+	- customize quick access toolbar
+	- freeze / unfreez panes
+	- split view
+	- display formula in cell (not calculated result) --> F9
+3. Enable collaboration
+	- Publishing file
+	- Hidden properties, personal information
+	- accessibility issues
+	- Compatibility issues (Excel version)
+4. Number Format and Data Manipulation
+	- merge cell
+	- number formatting (accounting, currency, number, text, date, etc.)
+	- rotate text
+	- text wrap
+	- simple formula
+	- copy, autofill, paste special
+	- format painter
+	- add marker (color fill / icon)
+5. Format as Table
+	- convert back to range
+	- add total row
+	- sort & filter (multilevel)
+6. Formula
+	- absolute cell/range reference
+	- function (sum, average, count, etc)
+	- text function (left, mid, right)
+	- simple if condition
+7. Charts
+	- create, format, modify
+	- change data source
+	- add/modify labels
+	- change title
+
+ALWAYS REMEMBER TO SAVE FILE

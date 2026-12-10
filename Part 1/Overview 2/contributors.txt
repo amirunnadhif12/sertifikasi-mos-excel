@@ -1,0 +1,22 @@
+﻿Donor	Lastname	Firstname	Street	City	State	Postal Code	Telephone	
+1	Allen	 Tony	123 Main St.	Los Angeles	CA	10642	(212) 444-0100	
+2	Baker	 Mary	54321 S. Strip	Las Vegas	NV	56843	(245) 678-0102	
+3	Campbell	 David	9483 Capital Dr.	Seattle	WA	67854	(453) 987-0102	
+4	DeGrasse	 Kirk	9685 Blackhawk	Orange	CA	12655	(543) 765-0199	
+5	Eaton	 Susan	98756 Golden Ave.	Reno	NV	56863	(567) 987-0133	
+6	Fine	 James	3214 LeBark St.	Eugene	OR	34567	(333) 555-0155	
+7	Galvin	 David	7463 Archway Dr.	Page	AZ	12987	(123) 456-0198	
+8	Kane	 John	8765 Holiday Dr.	Redmond	WA	67908	(234) 567-0176	
+9	Lee	 Aaron	1234 Elm St.	Spokane	WA	67934	(123) 456-0123	
+10	Mace	 Don	438 Kachning Circle	Wendover	NV	57643	(345) 654-0143	
+11	Narp	 Sylvie	123 River St.	Trukee	NV	57890	(654) 432-0176	
+12	O’Donnell	 Claire	87676 Beaver Blvd.	Corvallis	OR	63498	(765) 432-0187	
+13	Parker	 Darren	3827 Bird Blvd.	Phoenix	AZ	12946	(987) 654-0178	
+14	Rath	 Andrew	4938 Simpleton St.	Las Vegas	NV	57345	(746) 385-0157	
+15	Sanchez	 Ken	9483 Slot Machine Circle	Las Vegas	NV	57123	(874) 630-2156	
+16	Taylor	 Daniel 	8765 E. Sams 	Medford	OR	46679	(234) 836-0167	
+17	Valle	 Esther	7743 Linkway	Napa	CA	11656	(994) 938-0166	
+18	Walton	 Bryan	1234 Main	Newport	CA	13641	(980) 593-0125	
+19	Xylaras	 Ioannis	2345 Saint. Way	San Bernardino	CA	12639	(757) 847-0168	
+20	Zare	 Robert	894 Rodeo Dr.	Cheyenne	WY	22001	(948) 373-0124	
+								
