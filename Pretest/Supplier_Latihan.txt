@@ -1,0 +1,6 @@
+IDSupplier	NamaSupplier	Kota_Lama	Telepon
+SUP-01	PT Cahaya Timur	Sby	031-5550101
+SUP-02	CV Bintang Jaya	Jakarta	021-5550202
+SUP-03	UD Sumber Makmur	Sby	031-5550303
+SUP-04	PT Prima Logistik	Bandung	022-5550404
+SUP-05	CV Sentosa Abadi	Sby	031-5550505
